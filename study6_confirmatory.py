@@ -135,6 +135,9 @@ def run(folder, mode=None):
     V, SL = {}, {}
     for s, rows in S.items():
         v, sl = person(rows)
+        nst = sum(t[0] in "fs" for t in rows); ngo = sum(t[0] == "g" for t in rows); nx = sum(t[0] == "x" for t in rows)
+        if "failed_minus_successful" in v and nst and 0.25 <= sum(t[0] == "f" for t in rows) / nst <= 0.75 and ngo / max(1, ngo + nx) >= 0.6:
+            v["restricted_failed_minus_successful"] = v["failed_minus_successful"]     # sensitivity: usable stop performance and go accuracy
         if "failed_minus_successful" in v or "residual_after_failed" in v: V[s], SL[s] = v, sl
     res = summarize(V, SL, rng)
     def lo(k): return res[k]["CI"][0]
