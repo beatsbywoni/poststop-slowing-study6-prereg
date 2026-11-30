@@ -1,0 +1,59 @@
+{
+ "counts_no_rt": {
+  "participants": 226,
+  "median": {
+   "trials": 100.0,
+   "go_correct": 64.0,
+   "other": 3.0,
+   "failed": 14.0,
+   "successful": 19.0,
+   "p_respond": 0.44,
+   "f_k1": 5.0,
+   "s_k1": 7.0,
+   "g_k1": 25.0,
+   "f_k2": 2.0,
+   "s_k2": 3.0,
+   "go_pairs": 40.0,
+   "failed_pairs": 8.0,
+   "f_repeat": 2.0,
+   "s_repeat": 3.0
+  },
+  "minimum": {
+   "trials": 100.0,
+   "go_correct": 2.0,
+   "other": 0.0,
+   "failed": 0.0,
+   "successful": 0.0,
+   "p_respond": 0.0,
+   "f_k1": 0.0,
+   "s_k1": 0.0,
+   "g_k1": 0.0,
+   "f_k2": 0.0,
+   "s_k2": 0.0,
+   "go_pairs": 0.0,
+   "failed_pairs": 0.0,
+   "f_repeat": 0.0,
+   "s_repeat": 0.0
+  },
+  "maximum": {
+   "trials": 100.0,
+   "go_correct": 74.0,
+   "other": 66.0,
+   "failed": 35.0,
+   "successful": 33.0,
+   "p_respond": 1.0,
+   "f_k1": 17.0,
+   "s_k1": 19.0,
+   "g_k1": 41.0,
+   "f_k2": 10.0,
+   "s_k2": 10.0,
+   "go_pairs": 54.0,
+   "failed_pairs": 24.0,
+   "f_repeat": 9.0,
+   "s_repeat": 10.0
+  },
+  "eligible_double_difference": 196,
+  "eligible_residual": 191,
+  "eligible_k2": 97
+ }
+}
