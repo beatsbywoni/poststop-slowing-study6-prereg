@@ -1,0 +1,43 @@
+name: registered-analysis
+on:
+  workflow_dispatch:
+    inputs:
+      data_commit:
+        description: "Commit of OpenNeuroDatasets/ds002790 fixed in the registration"
+        required: true
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy==2.1.3 pandas==2.2.3
+      - name: The registration must be present and the code must match its checksum
+        run: |
+          test -f PREREGISTRATION_study6.md
+          sha256sum -c SHA256SUMS
+          git log -1 --format='%H %cI' -- PREREGISTRATION_study6.md study6_confirmatory.py
+      - name: Fetch the events files at the registered commit
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/OpenNeuroDatasets/ds002790.git data
+          cd data
+          git sparse-checkout init --no-cone
+          git sparse-checkout set '/sub-*/func/*_task-stopsignal_*events.tsv'
+          git checkout ${{ github.event.inputs.data_commit }}
+          git rev-parse HEAD
+      - name: Registered analysis
+        run: |
+          date -u +"run start %Y-%m-%d %H:%M:%S UTC" | tee run_log.txt
+          python3 study6_confirmatory.py data results_study6.json | tee -a run_log.txt
+          date -u +"run end %Y-%m-%d %H:%M:%S UTC" | tee -a run_log.txt
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add results_study6.json run_log.txt
+          git commit -m "Results of the registered analysis (run by the workflow)"
+          git push
