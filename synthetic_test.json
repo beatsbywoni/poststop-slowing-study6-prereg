@@ -1,0 +1,391 @@
+{
+ "effect_0_ms": {
+  "synthetic": false,
+  "files": 120,
+  "participants_with_values": 120,
+  "results": {
+   "change_failed_minus_successful": {
+    "n": 87,
+    "mean": -9.3584,
+    "CI": [
+     -28.2775,
+     9.4128
+    ],
+    "dz": -0.1045,
+    "share_positive": 0.4828
+   },
+   "dd_failed": {
+    "n": 120,
+    "mean": 24.0754,
+    "CI": [
+     15.1789,
+     32.8385
+    ],
+    "dz": 0.4904,
+    "share_positive": 0.65
+   },
+   "dd_successful": {
+    "n": 120,
+    "mean": 25.7953,
+    "CI": [
+     16.5591,
+     35.0298
+    ],
+    "dz": 0.501,
+    "share_positive": 0.6667
+   },
+   "failed_minus_successful": {
+    "n": 120,
+    "mean": -1.7199,
+    "CI": [
+     -13.4121,
+     9.9571
+    ],
+    "dz": -0.026,
+    "share_positive": 0.5167
+   },
+   "k2_failed_minus_successful": {
+    "n": 59,
+    "mean": 9.2181,
+    "CI": [
+     -14.154,
+     32.5074
+    ],
+    "dz": 0.1006,
+    "share_positive": 0.5085
+   },
+   "median_failed_minus_successful": {
+    "n": 120,
+    "mean": -2.225,
+    "CI": [
+     -16.7005,
+     12.0583
+    ],
+    "dz": -0.0278,
+    "share_positive": 0.4833
+   },
+   "post_failed_minus_successful_no_baseline": {
+    "n": 120,
+    "mean": -16.6749,
+    "CI": [
+     -25.2323,
+     -8.5583
+    ],
+    "dz": -0.3537,
+    "share_positive": 0.3917
+   },
+   "pre_failed_minus_successful": {
+    "n": 120,
+    "mean": -14.955,
+    "CI": [
+     -23.4891,
+     -6.2827
+    ],
+    "dz": -0.3096,
+    "share_positive": 0.375
+   },
+   "repeat_failed_minus_successful": {
+    "n": 90,
+    "mean": 9.3512,
+    "CI": [
+     -7.3411,
+     26.1512
+    ],
+    "dz": 0.1145,
+    "share_positive": 0.5778
+   },
+   "residual_after_failed": {
+    "n": 120,
+    "mean": 23.9967,
+    "CI": [
+     18.9434,
+     28.9105
+    ],
+    "dz": 0.8536,
+    "share_positive": 0.825
+   },
+   "rt_failed_minus_go_at_n": {
+    "n": 120,
+    "mean": -48.7993,
+    "CI": [
+     -53.208,
+     -44.3517
+    ],
+    "dz": -1.9632,
+    "share_positive": 0.025
+   },
+   "without_presignal_failed_minus_successful": {
+    "n": 120,
+    "mean": -1.3677,
+    "CI": [
+     -12.7622,
+     10.1169
+    ],
+    "dz": -0.0211,
+    "share_positive": 0.5167
+   },
+   "slopes": {
+    "lag1_go": {
+     "estimate": 0.1817,
+     "CI": [
+      0.1497,
+      0.2135
+     ]
+    },
+    "lag1_failed": {
+     "estimate": 0.1981,
+     "CI": [
+      0.1218,
+      0.2741
+     ]
+    },
+    "lag2_go": {
+     "estimate": 0.0783,
+     "CI": [
+      0.0409,
+      0.1179
+     ]
+    },
+    "lag2_successful": {
+     "estimate": 0.0152,
+     "CI": [
+      -0.0725,
+      0.1016
+     ]
+    },
+    "lag2_failed": {
+     "estimate": 0.0907,
+     "CI": [
+      0.0255,
+      0.1542
+     ]
+    },
+    "lag1_failed_minus_go": {
+     "estimate": 0.0163,
+     "CI": [
+      -0.0701,
+      0.1025
+     ]
+    },
+    "lag2_successful_minus_go": {
+     "estimate": -0.0631,
+     "CI": [
+      -0.1632,
+      0.0346
+     ]
+    },
+    "lag2_failed_minus_go": {
+     "estimate": 0.0123,
+     "CI": [
+      -0.0649,
+      0.0881
+     ]
+    }
+   }
+  },
+  "tests": {
+   "H18_supported": false,
+   "H18_contradicted": false,
+   "H19_supported": true,
+   "H19_contradicted": false,
+   "H20_supported": true,
+   "H20_set_point": false,
+   "H21_supported": true
+  }
+ },
+ "effect_20_ms": {
+  "synthetic": false,
+  "files": 120,
+  "participants_with_values": 120,
+  "results": {
+   "change_failed_minus_successful": {
+    "n": 85,
+    "mean": 10.8805,
+    "CI": [
+     -8.2967,
+     29.7298
+    ],
+    "dz": 0.1193,
+    "share_positive": 0.5529
+   },
+   "dd_failed": {
+    "n": 120,
+    "mean": 44.4781,
+    "CI": [
+     35.6418,
+     53.101
+    ],
+    "dz": 0.9062,
+    "share_positive": 0.825
+   },
+   "dd_successful": {
+    "n": 120,
+    "mean": 25.3343,
+    "CI": [
+     16.0798,
+     34.7588
+    ],
+    "dz": 0.4879,
+    "share_positive": 0.6333
+   },
+   "failed_minus_successful": {
+    "n": 120,
+    "mean": 19.1438,
+    "CI": [
+     7.1344,
+     31.283
+    ],
+    "dz": 0.285,
+    "share_positive": 0.625
+   },
+   "k2_failed_minus_successful": {
+    "n": 60,
+    "mean": 9.2982,
+    "CI": [
+     -13.9221,
+     33.0139
+    ],
+    "dz": 0.0991,
+    "share_positive": 0.5
+   },
+   "median_failed_minus_successful": {
+    "n": 120,
+    "mean": 18.3333,
+    "CI": [
+     3.7953,
+     32.7919
+    ],
+    "dz": 0.2261,
+    "share_positive": 0.575
+   },
+   "post_failed_minus_successful_no_baseline": {
+    "n": 120,
+    "mean": 3.3556,
+    "CI": [
+     -5.2306,
+     11.6095
+    ],
+    "dz": 0.0711,
+    "share_positive": 0.55
+   },
+   "pre_failed_minus_successful": {
+    "n": 120,
+    "mean": -15.7882,
+    "CI": [
+     -24.2024,
+     -7.2981
+    ],
+    "dz": -0.3258,
+    "share_positive": 0.3833
+   },
+   "repeat_failed_minus_successful": {
+    "n": 90,
+    "mean": 31.7212,
+    "CI": [
+     14.1314,
+     48.8651
+    ],
+    "dz": 0.3769,
+    "share_positive": 0.6778
+   },
+   "residual_after_failed": {
+    "n": 120,
+    "mean": 44.5318,
+    "CI": [
+     39.3625,
+     49.4909
+    ],
+    "dz": 1.5699,
+    "share_positive": 0.9333
+   },
+   "rt_failed_minus_go_at_n": {
+    "n": 120,
+    "mean": -49.5411,
+    "CI": [
+     -53.9561,
+     -45.0812
+    ],
+    "dz": -1.9707,
+    "share_positive": 0.025
+   },
+   "without_presignal_failed_minus_successful": {
+    "n": 120,
+    "mean": 19.4758,
+    "CI": [
+     7.4574,
+     31.1179
+    ],
+    "dz": 0.2945,
+    "share_positive": 0.6333
+   },
+   "slopes": {
+    "lag1_go": {
+     "estimate": 0.1774,
+     "CI": [
+      0.1459,
+      0.209
+     ]
+    },
+    "lag1_failed": {
+     "estimate": 0.1867,
+     "CI": [
+      0.1102,
+      0.2618
+     ]
+    },
+    "lag2_go": {
+     "estimate": 0.0759,
+     "CI": [
+      0.0386,
+      0.1154
+     ]
+    },
+    "lag2_successful": {
+     "estimate": 0.0138,
+     "CI": [
+      -0.0739,
+      0.0997
+     ]
+    },
+    "lag2_failed": {
+     "estimate": 0.0949,
+     "CI": [
+      0.0311,
+      0.1574
+     ]
+    },
+    "lag1_failed_minus_go": {
+     "estimate": 0.0093,
+     "CI": [
+      -0.0746,
+      0.0915
+     ]
+    },
+    "lag2_successful_minus_go": {
+     "estimate": -0.0622,
+     "CI": [
+      -0.1615,
+      0.0361
+     ]
+    },
+    "lag2_failed_minus_go": {
+     "estimate": 0.0189,
+     "CI": [
+      -0.0569,
+      0.0937
+     ]
+    }
+   }
+  },
+  "tests": {
+   "H18_supported": true,
+   "H18_contradicted": false,
+   "H19_supported": true,
+   "H19_contradicted": false,
+   "H20_supported": true,
+   "H20_set_point": false,
+   "H21_supported": true
+  }
+ },
+ "note": "Output of study6_confirmatory.py on files written by make_synthetic.py (120 simulated participants; 25 ms added after every stop trial; 0 or 20 ms more after failed stops). No real data."
+}
